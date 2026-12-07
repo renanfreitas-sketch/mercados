@@ -451,50 +451,6 @@ img{ max-width:100% }
     </div>
 
 
-    <!-- NOV 2026 -->
-    <div class="month-block reveal">
-      <div class="month-row"><span class="month-lbl">Novembro 2026</span><div class="month-rule"></div></div>
-      <div class="events-grid">
-
-        <div class="ev-card" data-id="sic-2026" data-tag="SIC 2026" data-name="SIC 2026 – Projeto Comprador" data-tipo="feira" onclick="toggleEvent(this)">
-          <div class="ev-photo" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9rLs-jjIeBohyLyLEOfwComW9lmryCqYAkoebXCzUpTRe5UgGrqlPrVqC&s=10')"></div>
-          <div class="ev-overlay"></div>
-          <div class="ev-top">
-            <div class="ev-date">11–13 Nov 2026</div>
-            <div style="display:flex;gap:5px;align-items:center">
-              <div class="ev-badge evento">Evento</div>
-              <div class="ev-check"><span class="ev-check-v">✓</span></div>
-            </div>
-          </div>
-          <div class="ev-body">
-            <div class="ev-loc">Brasil · Projeto Comprador</div>
-            <div class="ev-name">SIC 2026 – Projeto Comprador</div>
-            <div class="ev-desc">A Semana Internacional do Café é o maior evento da América Latina. O Projeto Comprador traz compradores internacionais qualificados ao Brasil para negócios diretos com produtores e exportadores de cafés especiais.</div>
-            <div class="ev-action">Selecionar</div>
-          </div>
-        </div>
-
-        <div class="ev-card" data-id="cafe-show-seoul" data-tag="SEOUL CAFE SHOW 2026" data-name="Seoul International Cafe Show 2026" data-tipo="feira" onclick="toggleEvent(this)">
-          <div class="ev-photo" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKkZCJekr_qblQn_Ijhn3FdMmKrRm9X8pm7dh1XMP8l0z-V366ispwhG4&s=10')"></div>
-          <div class="ev-overlay"></div>
-          <div class="ev-top">
-            <div class="ev-date">11–14 Nov 2026</div>
-            <div style="display:flex;gap:5px;align-items:center">
-              <div class="ev-badge evento">Evento</div>
-              <div class="ev-check"><span class="ev-check-v">✓</span></div>
-            </div>
-          </div>
-          <div class="ev-body">
-            <div class="ev-loc">Seul, Coreia do Sul</div>
-            <div class="ev-name">Seoul Intl Cafe Show 2026</div>
-            <div class="ev-desc">O maior evento de café da Coreia do Sul, um dos mercados que mais cresce no consumo de cafés especiais no mundo. Acesso direto a redes de cafeterias, torrefadores e distribuidores coreanos.</div>
-            <div class="ev-action">Selecionar</div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-    <div class="participacao-section" id="part-nov-2026"></div>
 
     <!-- JAN 2027 -->
     <div class="month-block reveal">
@@ -757,6 +713,24 @@ img{ max-width:100% }
           <span class="enc-status">Encerrada</span>
         </div>
 
+        <div class="enc-row">
+          <div class="enc-date">11–13 Nov 2026</div>
+          <div class="enc-info">
+            <div class="enc-name">SIC 2026 – Projeto Comprador</div>
+            <div class="enc-loc">Brasil · Projeto Comprador</div>
+          </div>
+          <span class="enc-status">Encerrada</span>
+        </div>
+
+        <div class="enc-row">
+          <div class="enc-date">11–14 Nov 2026</div>
+          <div class="enc-info">
+            <div class="enc-name">Seoul Intl Cafe Show 2026</div>
+            <div class="enc-loc">Seul, Coreia do Sul</div>
+          </div>
+          <span class="enc-status">Encerrada</span>
+        </div>
+
       </div>
     </div>
 
@@ -848,7 +822,7 @@ img{ max-width:100% }
       <div class="badge"><span class="bdot"></span>Adesão gratuita</div>
       <h4>Pronto para internacionalizar seu negócio?</h4>
       <p>Faça sua adesão ao Projeto Setorial "Brazil. The Coffee Nation" e tenha acesso a oportunidades exclusivas no mercado internacional de cafés especiais.</p>
-      <a href="http://bsca.associatec.com.br" target="_blank" rel="noopener" class="btn-adesao">Quero ser membro →</a>
+      <a href="https://www.bsca.com.br/projeto-setorial/" target="_blank" class="btn-adesao">Inscreva-se agora →</a>
       <p class="adesao-note">Gratuito · Sem compromisso · BSCA + ApexBrasil</p>
     </div>
   </div>
@@ -914,8 +888,6 @@ const PART_OPTS = {
 
 /* Event → month panel mapping */
 const MONTH_MAP = {
-  'sic-2026':                'part-nov-2026',
-  'cafe-show-seoul':         'part-nov-2026',
   'woc-dubai':               'part-jan-2027',
   'missao-oriente-medio-2027': 'part-jan-2027',
   'coffeefest-madrid':       'part-mar-2027',
@@ -975,7 +947,6 @@ function toggleEvent(card){
 
 function updatePanels(){
   const months = {
-    'part-nov-2026':  ['sic-2026','cafe-show-seoul'],
     'part-jan-2027':  ['woc-dubai','missao-oriente-medio-2027'],
     'part-mar-2027':  ['coffeefest-madrid','hotelex-shanghai','missao-asia-2027'],
     'part-abr-2027':  ['woc-new-orleans','woc-tokyo','missao-eua-2027'],
@@ -1190,7 +1161,5 @@ function showSuccess(evCards){
   document.getElementById('floatBar').classList.remove('show');
 }
 </script>
-<style>.reveal{opacity:1!important;animation:none!important}</style>
-<script>window.addEventListener("load",()=>{setTimeout(()=>{const e=document.querySelector(".adesao-box");if(e)e.scrollIntoView({block:"center"});},350)});</script>
 </body>
 </html>
